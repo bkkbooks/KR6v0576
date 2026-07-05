@@ -6,7 +6,6 @@ markers:
   - {type: page-break, offset: 0, content: '', id: KR6v0576_TX_002-0005a, ed: TX, 'n': 0005a, source_xml_id: TX29.0019.0005a}
   - {type: line-break, offset: 0, content: '', id: KR6v0576_TX_002-0005a01, ed: TX, 'n': 0005a01}
   - {type: 其他, offset: 0, content: 慈宗要藏目錄, id: KR6v0576_TX_002-mulu-1, level: '2'}
-  - {type: substitution, offset: 5, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: line-break, offset: 6, content: '', id: KR6v0576_TX_002-0005a02, ed: TX, 'n': 0005a02}
   - {type: xml-element, offset: 6, content: '', id: KR6v0576_TX_002-bkkxmlele1, name: list, role: open, attrs: {rend: no-marker}}
   - {type: xml-element, offset: 6, content: '', id: itemTX29p0005a0201, name: item, role: open, attrs: {'xml:id': itemTX29p0005a0201}}
@@ -139,7 +138,6 @@ markers:
   - {type: xml-element, offset: 209, content: '', id: itemTX29p0006a1001, name: item, role: open, attrs: {'xml:id': itemTX29p0006a1001}}
   - {type: xml-element, offset: 209, content: '', id: pTX29p0006a1001, name: p, role: open, attrs: {'xml:id': pTX29p0006a1001}}
   - {type: punctuation, offset: 210, content: 、, id: KR6v0576_TX_002-bkkpn17}
-  - {type: substitution, offset: 213, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 214, content: '', id: pTX29p0006a1001_end, name: p, role: close, attrs: {'xml:id': pTX29p0006a1001}}
   - {type: line-break, offset: 214, content: '', id: KR6v0576_TX_002-0006a11, ed: TX, 'n': 0006a11}
   - {type: xml-element, offset: 214, content: '', id: KR6v0576_TX_002-bkkxmlele21, name: list, role: open, attrs: {rend: no-marker}}
@@ -278,7 +276,6 @@ markers:
   - {type: xml-element, offset: 376, content: '', id: itemTX29p0008a0901, name: item, role: open, attrs: {'xml:id': itemTX29p0008a0901}}
   - {type: xml-element, offset: 376, content: '', id: pTX29p0008a0901, name: p, role: open, attrs: {'xml:id': pTX29p0008a0901}}
   - {type: punctuation, offset: 377, content: 、, id: KR6v0576_TX_002-bkkpn34}
-  - {type: substitution, offset: 383, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 384, content: '', id: pTX29p0008a0901_end, name: p, role: close, attrs: {'xml:id': pTX29p0008a0901}}
   - {type: line-break, offset: 384, content: '', id: KR6v0576_TX_002-0008a10, ed: TX, 'n': 0008a10}
   - {type: xml-element, offset: 384, content: '', id: KR6v0576_TX_002-bkkxmlele31, name: list, role: open, attrs: {rend: no-marker}}
@@ -294,7 +291,6 @@ markers:
   - {type: line-break, offset: 397, content: '', id: KR6v0576_TX_002-0008a12, ed: TX, 'n': 0008a12}
   - {type: xml-element, offset: 397, content: '', id: itemTX29p0008a1201, name: item, role: open, attrs: {'xml:id': itemTX29p0008a1201}}
   - {type: xml-element, offset: 397, content: '', id: pTX29p0008a1201, name: p, role: open, attrs: {'xml:id': pTX29p0008a1201}}
-  - {type: substitution, offset: 403, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: xml-element, offset: 409, content: '', id: pTX29p0008a1201_end, name: p, role: close, attrs: {'xml:id': pTX29p0008a1201}}
   - {type: xml-element, offset: 409, content: '', id: itemTX29p0008a1201_end, name: item, role: close, attrs: {'xml:id': itemTX29p0008a1201}}
   - {type: line-break, offset: 409, content: '', id: KR6v0576_TX_002-0008a13, ed: TX, 'n': 0008a13}
@@ -345,7 +341,6 @@ markers:
   - {type: xml-element, offset: 467, content: '', id: itemTX29p0009a0401, name: item, role: open, attrs: {'xml:id': itemTX29p0009a0401}}
   - {type: xml-element, offset: 467, content: '', id: pTX29p0009a0401, name: p, role: open, attrs: {'xml:id': pTX29p0009a0401}}
   - {type: punctuation, offset: 468, content: 、, id: KR6v0576_TX_002-bkkpn37}
-  - {type: substitution, offset: 478, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 479, content: '', id: pTX29p0009a0401_end, name: p, role: close, attrs: {'xml:id': pTX29p0009a0401}}
   - {type: xml-element, offset: 479, content: '', id: itemTX29p0009a0401_end, name: item, role: close, attrs: {'xml:id': itemTX29p0009a0401}}
   - {type: line-break, offset: 479, content: '', id: KR6v0576_TX_002-0009a05, ed: TX, 'n': 0009a05}
@@ -367,7 +362,6 @@ markers:
   - {type: line-break, offset: 494, content: '', id: KR6v0576_TX_002-0009a08, ed: TX, 'n': 0009a08}
   - {type: xml-element, offset: 494, content: '', id: itemTX29p0009a0801, name: item, role: open, attrs: {'xml:id': itemTX29p0009a0801}}
   - {type: xml-element, offset: 494, content: '', id: pTX29p0009a0801, name: p, role: open, attrs: {'xml:id': pTX29p0009a0801}}
-  - {type: substitution, offset: 499, original: 辯, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4109}}
   - {type: punctuation, offset: 502, content: —, id: KR6v0576_TX_002-bkkpn39}
   - {type: punctuation, offset: 502, content: —, id: KR6v0576_TX_002-bkkpn40}
   - {type: xml-element, offset: 502, content: '', id: KR6v0576_TX_002-bkkxmlele36, name: note, role: open, attrs: {place: inline}}
@@ -411,7 +405,6 @@ markers:
   - {type: xml-element, offset: 539, content: '', id: itemTX29p0010a0601, name: item, role: open, attrs: {'xml:id': itemTX29p0010a0601}}
   - {type: xml-element, offset: 539, content: '', id: pTX29p0010a0601, name: p, role: open, attrs: {'xml:id': pTX29p0010a0601}}
   - {type: punctuation, offset: 540, content: 、, id: KR6v0576_TX_002-bkkpn43}
-  - {type: substitution, offset: 543, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 544, content: '', id: pTX29p0010a0601_end, name: p, role: close, attrs: {'xml:id': pTX29p0010a0601}}
   - {type: line-break, offset: 544, content: '', id: KR6v0576_TX_002-0010a07, ed: TX, 'n': 0010a07}
   - {type: xml-element, offset: 544, content: '', id: KR6v0576_TX_002-bkkxmlele41, name: list, role: open, attrs: {rend: no-marker}}
@@ -501,4 +494,4 @@ markers:
   - {type: xml-element, offset: 636, content: '', id: itemTX29p0010a1001_end, name: item, role: close, attrs: {'xml:id': itemTX29p0010a1001}}
   - {type: xml-element, offset: 636, content: '', id: KR6v0576_TX_002-bkkxmlele48, name: list, role: close, attrs: {rend: no-marker}}
   back: []
-hash: sha256:52b5ecb38a97864203ced174e0c06246469882d09ad26f0d8cdd1ac4d9cd2924
+hash: sha256:d54c99d6eeabe0a4c5f56f4922597fabf4feeeba946e807c310762b22b5b9995
